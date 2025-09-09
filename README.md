@@ -1,4 +1,3 @@
-# Tugas-PBO
 # Tiket Machine
 
 import java.util.Scanner;
